@@ -1,0 +1,9 @@
+__pycache__/
+OUTPUT/
+All_Zips/
+Batch_Zips/
+logs/
+*.zip
+*.tif
+*.png
+*.aux.xml
